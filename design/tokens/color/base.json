@@ -1,0 +1,29 @@
+{
+  "color": {
+    "success": {
+      "light" : { "value": "{color.green.40}" },
+      "medium": { "value": "{color.green.60}" },
+      "dark"  : { "value": "{color.green.80}" }
+    },
+    "info": {
+      "light" : { "value": "{color.blue.40}" },
+      "medium": { "value": "{color.blue.60}" },
+      "dark"  : { "value": "{color.blue.80}" }
+    },
+    "danger": {
+      "light" : { "value": "{color.red.40}" },
+      "medium": { "value": "{color.red.60}" },
+      "dark"  : { "value": "{color.red.80}" }
+    },
+    "warning": {
+      "light" : { "value": "{color.yellow.40}" },
+      "medium": { "value": "{color.yellow.60}" },
+      "dark"  : { "value": "{color.yellow.80}" }
+    },
+    "grey": {
+      "light" : { "value": "{color.grey.30}" },
+      "medium": { "value": "{color.grey.60}" },
+      "dark"  : { "value": "{color.grey.90}" }
+    }
+  }
+}

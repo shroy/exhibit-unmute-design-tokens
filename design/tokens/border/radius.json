@@ -1,0 +1,11 @@
+{
+  "border": {
+    "radius": {
+      "DEFAULT": { "value": "{border.radius.sm}" },
+      "sm": { "value": "0.25rem" },
+      "md": { "value": "0.5rem"  },
+      "lg": { "value": "0.75rem" },
+      "xl": { "value": "1rem"    }
+    }
+  }
+}

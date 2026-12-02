@@ -1,0 +1,111 @@
+{
+  "border": {
+    "radius": {
+      "DEFAULT": "0.25rem",
+      "sm": "0.25rem",
+      "md": "0.5rem",
+      "lg": "0.75rem",
+      "xl": "1rem"
+    }
+  },
+  "color": {
+    "success": {
+      "light": "hsl(154, 67%, 73%)",
+      "medium": "hsl(154, 62%, 54%)",
+      "dark": "hsl(154, 99%, 30%)"
+    },
+    "info": {
+      "light": "hsl(194, 88%, 73%)",
+      "medium": "hsl(194, 82%, 57%)",
+      "dark": "hsl(194, 78%, 43%)"
+    },
+    "danger": {
+      "light": "hsl(332, 100%, 73%)",
+      "medium": "hsl(332, 90%, 56%)",
+      "dark": "hsl(332, 100%, 40%)"
+    },
+    "warning": {
+      "light": "hsl(33, 100%, 77%)",
+      "medium": "hsl(32, 100%, 65%)",
+      "dark": "hsl(32, 92%, 58%)"
+    },
+    "grey": {
+      "10": "hsl(190, 7%, 82%)",
+      "20": "hsl(194, 11%, 71%)",
+      "30": "hsl(194, 10%, 59%)",
+      "40": "hsl(196, 8%, 51%)",
+      "50": "hsl(193, 8%, 42%)",
+      "60": "hsl(180, 7%, 27%)",
+      "70": "hsl(163, 8%, 18%)",
+      "80": "hsl(156, 7%, 14%)",
+      "90": "hsl(150, 8%, 10%)",
+      "100": "hsl(140, 7%, 8%)",
+      "light": "hsl(194, 10%, 59%)",
+      "medium": "hsl(180, 7%, 27%)",
+      "dark": "hsl(150, 8%, 10%)",
+      "00": "hsl(0, 0%, 100%)"
+    },
+    "blue": {
+      "20": "hsl(194, 100%, 94%)",
+      "40": "hsl(194, 88%, 73%)",
+      "60": "hsl(194, 82%, 57%)",
+      "80": "hsl(194, 78%, 43%)",
+      "100": "hsl(194, 100%, 19%)"
+    },
+    "green": {
+      "20": "hsl(155, 100%, 94%)",
+      "40": "hsl(154, 67%, 73%)",
+      "60": "hsl(154, 62%, 54%)",
+      "80": "hsl(154, 99%, 30%)",
+      "100": "hsl(154, 100%, 19%)"
+    },
+    "yellow": {
+      "20": "hsl(33, 100%, 94%)",
+      "40": "hsl(33, 100%, 77%)",
+      "60": "hsl(32, 100%, 65%)",
+      "80": "hsl(32, 92%, 58%)",
+      "100": "hsl(32, 82%, 46%)"
+    },
+    "red": {
+      "20": "hsl(331, 100%, 94%)",
+      "40": "hsl(332, 100%, 73%)",
+      "60": "hsl(332, 90%, 56%)",
+      "80": "hsl(332, 100%, 40%)",
+      "100": "hsl(332, 100%, 19%)"
+    }
+  },
+  "font": {
+    "family": {
+      "display": "'SportingGrotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif",
+      "base": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif",
+      "mono": "Space Mono, Roboto Mono, monospace"
+    },
+    "weight": {
+      "light": "200",
+      "medium": "300",
+      "bold": "600",
+      "extrabold": "600"
+    }
+  },
+  "screens": {
+    "sm": "32em",
+    "md": "50em",
+    "lg": "80em",
+    "xl": "106em"
+  },
+  "size": {
+    "0": "0rem",
+    "5": "0.262rem",
+    "10": "0.512rem",
+    "20": "0.64rem",
+    "30": "0.8rem",
+    "40": "1rem",
+    "50": "1.25rem",
+    "60": "1.563rem",
+    "70": "1.953rem",
+    "80": "2.441rem",
+    "90": "3.052rem",
+    "100": "3.815rem",
+    "110": "4.768rem"
+  }
+}

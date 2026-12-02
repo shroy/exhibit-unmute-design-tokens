@@ -1,0 +1,21 @@
+{
+  "name": "unmute-design-tokens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An engineering exhibit of Unmute's original design token pipeline.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "tokens": "node design/build.cjs",
+    "build": "npm run tokens && node scripts/build.mjs",
+    "dev": "npm run build && node scripts/serve.mjs",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "style-dictionary": "3.9.2",
+    "sass": "1.83.1",
+    "@unocss/core": "0.65.1",
+    "@unocss/preset-uno": "0.65.1",
+    "wavesurfer.js": "7.3.4"
+  }
+}

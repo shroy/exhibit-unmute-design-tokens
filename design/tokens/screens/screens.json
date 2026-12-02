@@ -1,0 +1,8 @@
+{
+  "screens": {
+    "sm": { "value": "32em" },
+    "md": { "value": "50em" },
+    "lg": { "value": "80em" },
+    "xl": { "value": "106em" }
+  }
+}

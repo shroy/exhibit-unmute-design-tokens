@@ -1,0 +1,10 @@
+{
+  "font": {
+    "weight": {
+      "light"    : { "value": "200" },
+      "medium"   : { "value": "300" },
+      "bold"     : { "value": "600" },
+      "extrabold": { "value": "600" }
+    }
+  }
+}

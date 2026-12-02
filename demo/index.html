@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#181c1a">
+  <meta name="description" content="An Unmute experiment in carrying brand decisions from design to code. Follow the token pipeline, then compare color, typography, and spacing in an interface.">
+  <title>Unmute — Making room for a rebrand</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="./assets/SportingGrotesque-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./uno.css">
+  <link rel="stylesheet" href="./direction-specimens.css">
+  <style id="comparison-style"></style>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#experiment">Skip to the experiment</a>
+  <header class="site-header">
+    <a href="./" aria-label="Unmute home"><img src="./assets/unmute.svg" width="145" height="30" alt="Unmute"></a>
+    <a class="quiet-link" href="https://github.com/shroy/exhibit-unmute-design-tokens#readme">View on GitHub <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M7 5h8v8M15 5 5 15"/></svg></a>
+  </header>
+  <main id="experiment">
+    <section class="opening" aria-labelledby="title">
+      <h1 id="title">Making room<br>for a rebrand.</h1>
+      <div class="opening-copy"><p>While thinking through the Provide rebrand, I was exploring how to translate a Figma plugin’s JSON output into shared token code for different frameworks. Unmute was my testbed for reducing that repeated translation.</p><p>Begun around 2018–2020. This exhibit preserves the JSON-to-code pipeline; the Figma plugin and export step aren’t included.</p></div>
+    </section>
+    <section class="experiment" aria-labelledby="directions-title">
+      <div class="direction-intro"><div><h2 id="directions-title">Two ways to hear it.</h2><p>Same content. Different design decisions.</p></div><p class="fixture-note">New exhibit directions,<br>reconstructed through the original pipeline.</p></div>
+      <fieldset class="direction-picker"><legend class="sr-only">Compare the same collection fragment in two design directions</legend>
+<label class="direction-choice fieldwork-choice"><input type="radio" name="direction" value="fieldwork" checked><span class="direction-top"><span>Fieldwork</span><span class="direction-check" aria-hidden="true">✓</span></span><span class="direction-specimen" data-direction="fieldwork" aria-hidden="true"><span class="preview-heading">Room for the<br>in-between.</span><span class="preview-track"><span>Soft edges</span><span>0:12</span></span><span class="preview-button">Add to collection</span></span><span class="direction-rationale">Sporting Grotesque. Open intervals.</span></label>
+<label class="direction-choice signal-choice"><input type="radio" name="direction" value="signal"><span class="direction-top"><span>Signal</span><span class="direction-check" aria-hidden="true">✓</span></span><span class="direction-specimen" data-direction="signal" aria-hidden="true"><span class="preview-heading">Room for the<br>in-between.</span><span class="preview-track"><span>Soft edges</span><span>0:12</span></span><span class="preview-button">Add to collection</span></span><span class="direction-rationale">System sans. Tighter rhythm.</span></label>
+      </fieldset>
+      <details class="tuning"><summary><span>Tune the direction</span><span class="summary-hint">Color, type & rhythm</span><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><div class="tuning-content">
+      <div class="palette-bar">
+        <div class="palette-invitation"><h2>Try a different direction.</h2><p>Color, type, and scale.</p></div>
+        <fieldset class="palette-picker">
+          <legend class="sr-only">Choose an existing palette</legend>
+          <label class="palette-choice"><input type="radio" name="palette" value="green" checked><span class="color-disc green" aria-hidden="true"></span><span class="choice-name">Green</span><svg class="selected-mark" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m3 8 3 3 7-7"/></svg></label>
+          <label class="palette-choice"><input type="radio" name="palette" value="blue"><span class="color-disc blue" aria-hidden="true"></span><span class="choice-name">Blue</span><svg class="selected-mark" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m3 8 3 3 7-7"/></svg></label>
+          <label class="palette-choice"><input type="radio" name="palette" value="red"><span class="color-disc red" aria-hidden="true"></span><span class="choice-name">Red</span><svg class="selected-mark" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m3 8 3 3 7-7"/></svg></label>
+        </fieldset>
+      </div>
+      <div class="comparison-controls">
+        <div class="comparison-row">
+          <div class="control-description"><h3>Typography.</h3><p>Find the right voice.</p></div>
+          <fieldset id="typeface"><legend class="sr-only">Typography</legend>
+            <label class="type-choice sporting-choice"><input type="radio" name="typeface" value="original" checked><span class="type-specimen" aria-hidden="true">Aa</span><span class="option-name">Sporting</span></label>
+            <label class="type-choice sans-choice"><input type="radio" name="typeface" value="sans"><span class="type-specimen" aria-hidden="true">Aa</span><span class="option-name">Sans</span></label>
+            <label class="type-choice mono-choice"><input type="radio" name="typeface" value="mono"><span class="type-specimen" aria-hidden="true">Aa</span><span class="option-name">Mono</span></label>
+          </fieldset>
+        </div>
+        <div class="comparison-row">
+          <div class="control-description"><h3>Modular scale.</h3><p>Set the rhythm.</p></div>
+          <fieldset id="size-scale"><legend class="sr-only">Modular scale</legend>
+            <label><input type="radio" name="size-scale" value="gentle"><span class="option-name">Subtle</span></label>
+            <label><input type="radio" name="size-scale" value="original"><span class="option-name">Balanced</span></label>
+            <label><input type="radio" name="size-scale" value="pronounced" checked><span class="option-name">Pronounced</span></label>
+          </fieldset>
+        </div>
+        <p id="comparison-status" class="sr-only" role="status">Sporting typography and a pronounced rhythm selected.</p>
+      </div>
+      </div></details>
+      <div class="study-frame">
+      <div class="study-switcher" role="group" aria-label="Compare directions in the full study"><span>In the study</span><div><button type="button" data-direction="fieldwork" aria-pressed="true">Fieldwork</button><button type="button" data-direction="signal" aria-pressed="false">Signal</button></div></div>
+      <article class="sound-study bg-grey-90" id="sound-study" aria-label="Sound study using the selected palette">
+        <div class="collection-heading"><div><p class="collection-kicker">Unmute listening room</p><h2>Room for the<br>in-between.</h2></div><div class="collection-description"><p>A collection of textures,<br>quiet rhythms, and open space.</p><span id="edition-name">Fieldwork / collection study</span></div></div>
+        <div class="record-sleeve" aria-hidden="true">
+          <svg class="sleeve-art" viewBox="0 0 340 340" fill="none"><defs><clipPath id="sleeve-clip"><rect width="340" height="340"/></clipPath></defs><g clip-path="url(#sleeve-clip)"><path class="art-ribbon" d="M-40 265C10 265 10 155 60 155S110 265 160 265 210 155 260 155 310 265 360 265"/><path class="art-ribbon secondary-ribbon" d="M-40 265C10 265 10 155 60 155S110 265 160 265 210 155 260 155 310 265 360 265"/></g></svg>
+          <div class="sleeve-type">room<br>for sound.</div><span class="sleeve-caption">a study in closer listening</span>
+        </div>
+        <div class="sound-content">
+          <div class="study-heading"><div><h3>Soft edges</h3><p>Synthetic waveform · 12 seconds</p></div><button class="save-button" id="save-button" type="button" aria-label="Save sound study" aria-pressed="false"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button></div>
+          <div id="waveform" role="img" aria-label="Synthetic waveform rendered with generated JavaScript color tokens"></div>
+          <div class="time-ruler" aria-hidden="true"><span>0:00</span><span>0:04</span><span>0:08</span><span>0:12</span></div>
+          <ul class="collection-tracks" aria-label="Collection sketches"><li><span>Low frequencies</span><span>Texture study</span></li><li><span>Open air</span><span>Rhythm study</span></li></ul>
+          <div class="study-controls"><button class="sample-button" id="sample-button" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path id="collection-icon" d="M10 4v12M4 10h12"/></svg><span id="sample-label">Add to collection</span></button><span class="sample-feedback" id="sample-feedback" role="status">A working example, not a live account.</span></div>
+        </div>
+      </article>
+      </div>
+      <div class="experiment-caption"><button type="button" id="reset-comparison">Reset study</button><p>One shared scale shapes type, horizontal gaps, and vertical stacks.<br>The waveform reads generated JavaScript; the interface reads CSS.</p><div class="opacity-control"><div><label for="opacity">Button opacity</label><output for="opacity" id="opacity-value">100%</output></div><input id="opacity" type="range" min="20" max="100" value="100"></div></div>
+      <p id="demo-error" role="alert" hidden></p>
+      <p id="palette-announcement" class="sr-only" role="status"></p>
+      <noscript><p class="error-note">Enable JavaScript to switch palettes and render the waveform. The source and compiled CSS remain available below.</p></noscript>
+    </section>
+      <div class="handoff" aria-labelledby="handoff-title">
+        <div class="handoff-heading"><h3 id="handoff-title">One decision, two representations.</h3><a href="./source/design/build.cjs">Style Dictionary</a></div>
+        <div class="handoff-flow"><div class="handoff-source"><span class="contract-label">Source → resolved alias</span><code id="trace-source">#42d294</code><code id="trace-alias">success.medium</code></div><div class="handoff-output"><span class="contract-label">CSS · leave opacity to the component</span><code id="trace-css">--color-success-medium: 154, 62%, 54%;</code></div><div class="handoff-output"><span class="contract-label">JavaScript · give the renderer a color</span><code id="trace-js">successMedium = "hsl(154, 62%, 54%)"</code></div></div>
+        <p class="semantic-limit">Palette reuse, not complete brand theming: switching green → blue selects success → info in the original aliases. A brand-accent role would let the brand change while success and danger keep their meaning.</p>
+      </div>
+    <ul class="consumer-contracts" aria-label="Four contracts from one token source">
+      <li><a href="./generated/_variables.scss"><strong>CSS</strong><span>Channels for component opacity</span></a></li><li><a href="./source/docs/original-consumer.md"><strong>Web Components</strong><span>JS colors & sizes for WaveSurfer</span></a></li><li><a href="./source/design/config.json"><strong>Sass</strong><span>Values & media-query breakpoints</span></a></li><li><a href="./source/demo/uno.config.mjs"><strong>UnoCSS</strong><span>JSON for a shared utility theme</span></a></li>
+    </ul>
+    <section class="finding" aria-label="What this demonstrates"><h2>Shared values.<br>Still a design decision.</h2><div><p>The reconstruction shows a direction reaching collection typography, controls, and a renderer through the same inputs. The original waveform lived inside a Web Component; this smaller fixture uses WaveSurfer directly.</p><p>Tokens carry values, not the whole rebrand. Aliases resolve at build time, and many original components used palette values directly. A complete theme change would need a more consistent semantic layer.</p></div></section>
+    <details class="underneath" id="underneath">
+      <summary><span>Look underneath</span><span class="summary-hint">Source & generated values</span><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary>
+      <div class="implementation">
+        <div class="source-heading"><span class="source-dot" aria-hidden="true"></span><code id="source-value">#42d294</code><span id="token-path">color.green.60</span><a href="./source/design/tokens/color/pallette.json">Source JSON</a></div>
+        <div class="output-row"><div><h3>Give it a meaning.</h3><p>An alias points to the palette.</p></div><pre id="source-code">success.medium: {color.green.60}</pre><a href="./source/design/tokens/color/base.json">Aliases</a></div>
+        <div class="output-row"><div><h3>Leave opacity to CSS.</h3><p>The custom transform removes the HSL wrapper.</p></div><pre id="css-code">--color-green-60: 154, 62%, 54%;</pre><a href="./source/design/build.cjs">Transform</a></div>
+        <div class="output-row"><div><h3>Use it inside a Web Component.</h3><p>The original waveform hook passes JavaScript tokens to WaveSurfer.</p></div><pre id="js-code">green60 = "hsl(154, 62%, 54%)"</pre><a href="./source/docs/original-consumer.md">Original consumer</a></div>
+        <div class="output-row"><div><h3>Try another type direction.</h3><p>Display and base families come from token inputs.</p></div><pre id="font-code"></pre><a href="./source/design/tokens/font/font.json">Font tokens</a></div>
+        <div class="output-row"><div><h3>Change the shared scale.</h3><p>One progression for type, horizontal gaps, and vertical stacks.</p></div><pre id="scale-code"></pre><a href="./source/design/tokens/size/size.json">Size tokens</a></div>
+        <p id="resolved-alias" class="resolved-alias"></p>
+        <div class="responsive-proof"><div><h3>More than color.</h3><p>Sass and UnoCSS also share the same <code>50em</code> breakpoint. Resize the window to compare.</p><a href="./source/demo/uno.config.mjs">UnoCSS mapping</a></div><div class="breakpoint-readout p-40 rounded-md bg-grey-90 text-grey-00"><p><span>Sass</span><span class="sass-status"></span></p><p><span>UnoCSS</span><span class="md:hidden">Below md</span><span class="hidden md:inline">md and above</span></p></div></div>
+        <a class="configuration-link" href="./source/design/config.json">See the complete output configuration</a>
+      </div>
+    </details>
+    <footer><p>An independent experiment, begun around 2018–2020.<br>Original architecture designed and built without AI assistance.</p><a href="https://github.com/shroy/exhibit-unmute-design-tokens#readme">Read the case study on GitHub</a></footer>
+  </main>
+</body>
+</html>

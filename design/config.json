@@ -1,0 +1,122 @@
+{
+  "source": [
+    "tokens/**/*.json"
+  ],
+  "platforms": {
+    "css": {
+      "transformGroup": "scss",
+      "transforms": [
+        "attribute/cti",
+        "name/cti/kebab",
+        "size/rem",
+        "color/hsl",
+        "color/hsl-alpha"
+      ],
+      "buildPath": "../generated/",
+      "files": [
+        {
+          "destination": "_variables.scss",
+          "format": "css/variables"
+        }
+      ],
+      "options": {
+        "showFileHeader": false
+      }
+    },
+    "scss": {
+      "transformGroup": "scss",
+      "transforms": [
+        "attribute/cti",
+        "name/cti/kebab",
+        "size/rem"
+      ],
+      "buildPath": "../generated/",
+      "files": [
+        {
+          "destination": "_sass-variables.scss",
+          "filter": "exceptScreens",
+          "format": "scss/variables"
+        }
+      ],
+      "options": {
+        "showFileHeader": false
+      }
+    },
+    "breakpoints": {
+      "transformGroup": "scss",
+      "transforms": [
+        "attribute/cti",
+        "name/cti/kebab",
+        "size/rem"
+      ],
+      "buildPath": "../generated/",
+      "files": [
+        {
+          "destination": "_breakpoints.scss",
+          "filter": "onlyScreens",
+          "format": "scss/variables"
+        }
+      ],
+      "options": {
+        "showFileHeader": false
+      }
+    },
+    "js-colors": {
+      "transformGroup": "js",
+      "transforms": [
+        "attribute/cti",
+        "name/ti/camel",
+        "color/hsl"
+      ],
+      "buildPath": "../generated/",
+      "files": [
+        {
+          "destination": "colors.js",
+          "filter": "onlyColors",
+          "format": "javascript/es6"
+        }
+      ],
+      "options": {
+        "showFileHeader": false
+      }
+    },
+    "js-sizes": {
+      "transformGroup": "js",
+      "transforms": [
+        "attribute/cti",
+        "name/cti/camel",
+        "size/rem"
+      ],
+      "buildPath": "../generated/",
+      "files": [
+        {
+          "destination": "sizes.js",
+          "filter": "onlySizes",
+          "format": "javascript/es6"
+        }
+      ],
+      "options": {
+        "showFileHeader": false
+      }
+    },
+    "web": {
+      "transformGroup": "js",
+      "transforms": [
+        "attribute/cti",
+        "name/cti/camel",
+        "size/rem",
+        "color/hsl"
+      ],
+      "buildPath": "../generated/",
+      "files": [
+        {
+          "destination": "variables.json",
+          "format": "json/nested"
+        }
+      ],
+      "options": {
+        "showFileHeader": false
+      }
+    }
+  }
+}
